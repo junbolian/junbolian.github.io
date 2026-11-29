@@ -1,9 +1,10 @@
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-View%20All-4285F4?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=swfyyjkAAAAJ&hl=en)
 
-<div class="pub-group">Retail Pricing and Demand Learning</div>
+<div class="pub-group">Retail Operations: Pricing, Assortment, and Inventory</div>
 <div class="pub-list">
 <div class="pub"><div class="pub-title">Estimation or Experimentation? Demand Learning Under Partial Price Transparency</div><div class="pub-authors"><b>Lian, J.J.</b>, Qin, H., Teo, C.-P.</div><div class="pub-meta"><span class="pub-venue">Working Paper</span><span class="pub-year">2026</span><span class="pub-links"><a href="https://ssrn.com/abstract=7620880">Paper</a><a href="static/assets/Poster/demand_learning_poster_en.pdf">Poster</a></span></div><div class="pub-talk"><i class="bi bi-mic"></i> Talk: Association for Supply Chain Innovation (ASCI) Conference 2027, Guangzhou, China</div></div>
 <div class="pub"><div class="pub-title">Localizing Prices from Price Ladders: What Uniform-Price Sales Reveal</div><div class="pub-authors"><b>Lian, J.J.</b>, Qin, H., Zhang, C., Teo, C.-P.</div><div class="pub-meta"><span class="pub-venue">Working Paper</span><span class="pub-year">2026</span></div></div>
+<div class="pub"><div class="pub-title">Executing Candidate Policies in Dual-Sourcing Inventory Systems: Cost Guarantees and Exact Certificates</div><div class="pub-authors"><b>Lian, J.J.</b></div><div class="pub-meta"><span class="pub-venue">Under Review at Naval Research Logistics</span><span class="pub-year">2026</span><span class="pub-links"><a href="https://ssrn.com/abstract=7446638">Paper</a></span></div></div>
 <div class="pub"><div class="pub-title">Repricing a Large Assortment Without Demand Curves</div><div class="pub-authors"><b>Lian, J.J.</b>, Qin, H., Teo, C.-P.</div><div class="pub-meta"><span class="pub-venue">Work in Progress</span></div><div class="pub-talk"><i class="bi bi-shop"></i> Store-level field experiment at Wenzhou Buyi Pharmacy Chain scheduled to begin in March 2027</div></div>
 </div>
 <div class="pub-group">Large Language Models for Optimization</div>
