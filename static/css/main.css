@@ -757,6 +757,10 @@ a:hover {
     color: var(--text-secondary);
 }
 
+#research-md p + p {
+    margin-top: 0.75rem;
+}
+
 /* ========================================
    Selected publication cards
    ======================================== */
@@ -765,6 +769,19 @@ a:hover {
     flex-direction: column;
     gap: 0.85rem;
     margin-top: 1rem;
+}
+
+#publications-md .pub-group {
+    margin-top: 1.75rem;
+    padding-left: 0.75rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--primary);
+    border-left: 3px solid var(--primary);
+}
+
+#publications-md .pub-group + .pub-list {
+    margin-top: 0.75rem;
 }
 
 #publications-md .pub {

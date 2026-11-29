@@ -5,7 +5,7 @@
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-blue?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=swfyyjkAAAAJ&hl=zh-CN)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Junbo-Lian-2)
 
-**连俊博**，[新加坡国立大学（NUS）](https://nus.edu.sg/)[运筹学与分析研究院（IORA）](https://iora.nus.edu.sg/)博士生，导师为 [Chung-Piaw Teo 教授](https://iora.nus.edu.sg/people-p/teo-chung-piaw/) 和 [Hanzhang Qin 教授](https://hanzhangqin.com/)。硕士毕业于[美国西北大学](https://www.northwestern.edu/)[机器学习与数据科学（MLDS）](https://www.mccormick.northwestern.edu/machine-learning-data-science/)项目。研究方向为零售定价、品类优化以及面向运筹学的大语言模型。他是[三顾 Thrice AI](https://thrice.cn/) 的创始人和 CEO，公司为传统企业提供 AI 实施与培训服务；同时担任温州市布衣大药房（全国百强药品零售企业）首席分析官，搭建了公司的定价体系和已在日常运营中使用的长尾品类优化智能体。早期从事进化计算与深度学习研究，其中两篇论文入选 *ESI 热点论文*，四篇入选 *ESI 高被引论文*。2024 年获*国家奖学金*。
+**连俊博**，[新加坡国立大学（NUS）](https://nus.edu.sg/)[运筹学与分析研究院（IORA）](https://iora.nus.edu.sg/)博士生，导师为 [Chung-Piaw Teo 教授](https://iora.nus.edu.sg/people-p/teo-chung-piaw/) 和 [Hanzhang Qin 教授](https://hanzhangqin.com/)。硕士毕业于[美国西北大学](https://www.northwestern.edu/)[机器学习与数据科学（MLDS）](https://www.mccormick.northwestern.edu/machine-learning-data-science/)项目。研究主线是面向零售运营的可靠 AI 决策，包括两个相互支撑的方向：零售定价与需求学习，以及可靠的大语言模型优化建模。他是[三顾 Thrice AI](https://thrice.cn/) 的创始人和 CEO，公司为传统企业提供 AI 实施与培训服务；同时兼职担任温州市布衣大药房（全国百强药品零售企业）首席分析官，搭建了公司的定价体系和已在日常运营中使用的长尾品类优化智能体。早期从事进化计算与深度学习研究，其中两篇论文入选 *ESI 热点论文*，四篇入选 *ESI 高被引论文*。2024 年获*国家奖学金*。
 
 #### 邮箱
 [JLian@u.nus.edu](mailto:JLian@u.nus.edu) &ensp;|&ensp; [junbolian@qq.com](mailto:junbolian@qq.com)
@@ -18,4 +18,4 @@
 </div>
 
 #### 研究方向
-零售定价、品类优化、面向运筹学的大语言模型
+面向零售运营的可靠 AI 决策：零售定价与需求学习；可靠的大语言模型优化建模
