@@ -18,4 +18,4 @@
 </div>
 
 #### Research Interests
-Retail Operations (Pricing, Assortment, Inventory), Large Language Models for Optimization.
+Retail Operations, Large Language Models for Optimization.
